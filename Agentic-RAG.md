@@ -4,7 +4,10 @@ https://blog.csdn.net/2301_78285120/article/details/135494908
 * 吴恩达 Agentic <BR>
 https://blog.csdn.net/m0_59235945/article/details/139753321
 
-* 如果评价RAG应用的质量
+* 如果评价RAG应用的质量 <BR>
 https://cloud.tencent.com/developer/article/2376689
+
+* 构建Agentic RAG <BR>
+https://cloud.tencent.com/developer/article/2317435
 
 
