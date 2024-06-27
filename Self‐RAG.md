@@ -1,4 +1,4 @@
 Self-RAG <BR>
-https://blog.csdn.net/qq_45668004/article/details/138043130
+https://zhuanlan.zhihu.com/p/682482995
 
-* 首先由LLM判断是否需要知识检索
+![image](https://github.com/Aleeeeexxxxx/LLM/assets/167838389/3193f8d8-8f71-42cf-8aa8-1d54bf4d8c7e)
